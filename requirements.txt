@@ -1,0 +1,7 @@
+google-genai
+pywebview
+SpeechRecognition
+pyaudio
+requests
+pyautogui
+python-dotenv
